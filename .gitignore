@@ -1,0 +1,45 @@
+# Android Studio / IntelliJ
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetSelector.xml
+
+# Local SDK path
+local.properties
+
+# Gradle
+.gradle/
+.gradle-offline/
+.gradle-user/
+.gradle-user-home/
+.gradle-tmp/
+
+# Build outputs
+build/
+app/build/
+*/build/
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# Captures / logs
+captures/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Signing files
+*.jks
+*.keystore
+
+# APK / AAB outputs
+*.apk
+*.aab
+
